@@ -19,9 +19,10 @@
 <%
    i=13;
    strTmp="Declaration Demo";
-   out.print("The value of i is:");
-   out.print(i);
-   out.print("<br>");
-   out.print(strTmp);
+
 %>
+out.print("The value of i is:");
+out.print(i);
+out.print("<br>");
+out.print(strTmp);
 </body>
